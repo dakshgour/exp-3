@@ -1,16 +1,126 @@
-# React + Vite
+# Experiment 3 – React.js Applications
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+## 👤 Student Details
 
-Currently, two official plugins are available:
+* **Name:** Daksh Gour
+* **UID:** 24IBD70012
+* **Class:** 24BDS 3(B)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## 📌 Objective
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+To understand and implement:
 
-## Expanding the ESLint configuration
+* React components and JSX
+* State management
+* Event handling
+* Component reusability
+* Basic application development using React
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+---
+
+## 🛠️ Technologies Used
+
+* React.js
+* JavaScript (ES6)
+* HTML
+* CSS
+
+---
+
+## 📂 Project Structure
+
+react-exp/
+├── exp3.1
+├── exp3.2
+├── exp3.3
+
+---
+
+# 🔹 Experiment 3.1 – Product Card Component
+
+## 📌 Description
+
+* Created reusable product card components
+* Displayed product details using props
+
+## ⚙️ Features
+
+* Product name, price, and stock status
+* Conditional rendering (In Stock / Out of Stock)
+* Clean UI using CSS
+
+---
+
+# 🔹 Experiment 3.2 – Library Management System
+
+## 📌 Description
+
+* Built a simple library system using React state
+
+## ⚙️ Features
+
+* Add new books
+* Remove books
+* Search functionality
+* Dynamic rendering using state
+
+---
+
+# 🔹 Experiment 3.3 – Class Inheritance (Person Hierarchy)
+
+## 📌 Description
+
+* Implemented class-based components
+* Demonstrated inheritance concept
+
+## ⚙️ Features
+
+* Base class: Person
+* Derived classes: Student, Teacher
+* Display different properties dynamically
+
+---
+
+## ⚙️ Setup Instructions
+
+1. Install dependencies:
+
+```bash id="k0e0zv"
+npm install
+```
+
+2. Start React app:
+
+```bash id="h7lqz4"
+npm start
+```
+
+3. Open browser:
+
+```text id="7lj7ch"
+http://localhost:3000
+```
+
+---
+
+## ✅ Output
+
+* Successfully rendered React components
+* Dynamic UI updates using state
+* Reusable components implemented
+* Inheritance concept demonstrated
+
+---
+
+## 🎯 Conclusion
+
+This experiment demonstrates:
+
+* Core concepts of React.js
+* Component-based architecture
+* State and event handling
+* Building interactive web applications
+
+---
